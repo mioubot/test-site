@@ -1,0 +1,22 @@
+COMMENT AJOUTER VOS PHOTOS
+==========================
+Mettez vos photos dans CE dossier "photos", a cote de index.html.
+Nommez chaque photo avec le numero du pneu (le "id" dans la liste en bas de index.html) :
+
+  1.jpg   pour le pneu id:1
+  2.jpg   pour le pneu id:2
+  ...
+
+Formats acceptes : .jpg, .jpeg, .png ou .webp.
+Si une photo manque, le site affiche un dessin du pneu a la place.
+
+Conseil : prenez vos pneus en photo vous-meme, sur un fond simple,
+avec la bande de roulement visible. Ca rassure beaucoup les acheteurs.
+
+POUR MODIFIER VOS PNEUS ET VOS PRIX
+===================================
+Ouvrez index.html et cherchez "VOS PNEUS". Chaque ligne est un pneu :
+  qty  = nombre de pneus disponibles
+  mm   = profondeur restante en mm
+  an   = annee de fabrication (DOT)
+  prix = prix d'un pneu en euros
